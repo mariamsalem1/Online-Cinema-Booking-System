@@ -1,0 +1,42 @@
+# Eclipse
+.metadata/
+.recommenders/
+.settings/
+.classpath
+.project
+.factorypath
+*.launch
+
+# Build output
+bin/
+build/
+target/
+out/
+*.class
+*.war
+*.ear
+*.jar
+
+# Keep project libraries if you add a local lib folder later
+!lib/*.jar
+
+# Logs and OS files
+*.log
+derby.log
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local databases (Derby leftover; app uses MySQL)
+cinemaDB/
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Secrets and local config
+.env
+*.local
+credentials.json
